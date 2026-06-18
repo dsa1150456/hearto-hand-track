@@ -1,6 +1,7 @@
 import * as THREE from 'three'
 
-const PARTICLE_COUNT = 8000
+// ponytail: fewer particles on mobile for performance
+const PARTICLE_COUNT = window.innerWidth < 600 ? 4000 : 8000
 
 /**
  * Generate a densely-filled 3D heart volume.

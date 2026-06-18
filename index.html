@@ -101,6 +101,36 @@
       .instructions strong {
         color: #ff6b9d;
       }
+
+      /* ── Mobile responsive ── */
+      @media (max-width: 600px) {
+        .camera-box {
+          width: 140px;
+          height: 105px;
+          bottom: 12px;
+          right: 12px;
+          border-radius: 10px;
+        }
+
+        #status {
+          font-size: 14px;
+          top: 16px;
+          max-width: 90vw;
+          white-space: normal;
+        }
+
+        #status.heart-active {
+          font-size: 18px;
+        }
+
+        .instructions {
+          width: 140px;
+          bottom: 125px;
+          right: 12px;
+          font-size: 11px;
+          padding: 8px 10px;
+        }
+      }
     </style>
   </head>
   <body>
